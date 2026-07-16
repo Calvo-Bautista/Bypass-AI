@@ -161,6 +161,20 @@ p{font-size:clamp(15px,1.15vw,20px);line-height:1.5}
 .track{height:10px;background:rgba(255,255,255,.09);border-radius:99px;overflow:hidden}
 .track span{display:block;height:100%;width:12%;border-radius:inherit;background:linear-gradient(90deg,var(--pink-2),var(--red));opacity:.22}
 
+
+.pre .metric label{
+  line-height:1.25;
+  max-width:95%;
+}
+.pre .metric:nth-child(2) label,
+.pre .metric:nth-child(4) label{
+  font-size:12px;
+}
+.pre .metric:nth-child(3) .value{
+  font-size:clamp(34px,3.7vw,58px);
+  letter-spacing:-.05em;
+}
+
 /* 3 - prototype */
 .prototype{background:var(--white)}
 .prototype .kicker{color:var(--red)}
@@ -684,10 +698,22 @@ p{font-size:clamp(15px,1.15vw,20px);line-height:1.5}
           
         </div>
         <div class="metrics">
-          <div class="metric pop" style="--d:90ms"><div class="value" data-editable data-key="pre1">—</div><label data-editable data-key="pre1label">Reclamos totales analizados</label><small></small></div>
-          <div class="metric pop" style="--d:150ms"><div class="value" data-editable data-key="pre2">—</div><label data-editable data-key="pre2label">Volumen potencialmente absorbible</label><small></small></div>
-          <div class="metric pop" style="--d:210ms"><div class="value" data-editable data-key="pre3">—</div><label data-editable data-key="pre3label">TMO de la operatoria actual</label><small></small></div>
-          <div class="metric pop" style="--d:270ms"><div class="value" data-editable data-key="pre4">—</div><label data-editable data-key="pre4label">FCR de la operatoria actual</label><small></small></div>
+          <div class="metric pop" style="--d:90ms">
+            <div class="value">32.378</div>
+            <label>Reclamos totales analizados</label>
+          </div>
+          <div class="metric pop" style="--d:150ms">
+            <div class="value">11.247</div>
+            <label>Volumen correspondiente a desconocimiento de débitos y consumos</label>
+          </div>
+          <div class="metric pop" style="--d:210ms">
+            <div class="value">00:12:00</div>
+            <label>TMO de la operatoria actual</label>
+          </div>
+          <div class="metric pop" style="--d:270ms">
+            <div class="value">5.364</div>
+            <label>Cantidad automatizable de los casos totales</label>
+          </div>
         </div>
         <div class="pre-lower">
           <div class="blank-chart reveal" style="--d:250ms">
